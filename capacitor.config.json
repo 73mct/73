@@ -1,0 +1,16 @@
+{
+  "appId": "com.quantterminal.app",
+  "appName": "Quant Terminal",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true,
+    "allowNavigation": ["localhost", "127.0.0.1"]
+  },
+  "plugins": {
+    "Nodejs": {
+      "nodeDir": "nodejs",
+      "startMode": "auto"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Dependencies are reinstalled by the build.
+node_modules/
+
+# Build output (all rebuildable).
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/public/
+.gradle/
+*.apk
+*.aab
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+npm-debug.log*
